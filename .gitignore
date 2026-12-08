@@ -10,6 +10,8 @@ lede/
 libwrt/
 immortalwrt/
 airoha-wrt/
+ponwrt/
+zwrt/
 compilecfg/test.ini
 deconfig/test.config
 *.swp
